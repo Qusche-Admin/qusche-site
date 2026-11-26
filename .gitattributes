@@ -1,0 +1,4 @@
+# The CSP hash covers the exact bytes of each <style> block: keep LF line endings everywhere,
+# or a CRLF checkout would change those bytes and the browser would block the page styles.
+* text=auto eol=lf
+*.png binary
